@@ -1,0 +1,6 @@
+{
+  "name": "Trazo9",
+  "description": "Estudio para crear, grabar y exportar animaciones hechas con código en formato vertical 9:16 a MP4 para YouTube Shorts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
